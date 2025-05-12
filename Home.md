@@ -8,5 +8,5 @@
 3. [Servicios de red requeridos para el correcto funcionamiento de la red SOHO](#servicios-de-red-requeridos-para-el-correcto-funcionamiento-de-la-red-soho)
 4. [Verificación y análisis del funcionamiento de la topología](#verificación-y-análisis-del-funcionamiento-de-la-topología)
 5. [Retos presentados en el montaje](#retos-presentados-en-el-montaje)
-6. [Roles](#Roles)
+6. [Roles](Roles)
 7. [Referencias](#referencias)
