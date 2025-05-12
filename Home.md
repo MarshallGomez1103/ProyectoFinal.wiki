@@ -3,10 +3,10 @@
 
 ## Índice
 
-1. [Pasos seguidos en la realización del proyecto](1.-pasos-seguidos-en-la-realización-del-proyecto)
-2. [Resultados y Análisis](2.-resultados-y-análisis)
-3. [Servicios de red requeridos para el correcto funcionamiento de la red SOHO](3.-servicios-de-red-requeridos-para-el-correcto-funcionamiento-de-la-red-soho)
-4. [Verificación y análisis del funcionamiento de la topología](4.-verificación-y-análisis-del-funcionamiento-de-la-topología)
-5. [Retos presentados en el montaje](5.-retos-presentados-en-el-montaje)
+1. [Pasos seguidos en la realización del proyecto](1.-Pasos-seguidos-en-la-realización-del-proyecto:)
+2. [Resultados y Análisis](2.-Resultados-y-Análisis:)
+3. [Servicios de red requeridos para el correcto funcionamiento de la red SOHO](3.-Servicios-de-red-requeridos-para-el-correcto-funcionamiento-de-la-red-SOHO:)
+4. [Verificación y análisis del funcionamiento de la topología](4.-Verificación-y-análisis-del-funcionamiento-de-la-topología:)
+5. [Retos presentados en el montaje](5.-Retos-presentados-en-el-montaje:)
 6. [Roles](6.-roles)
-7. [Referencias](7.-referencias)
+7. [Referencias](7.-Referencias:)
