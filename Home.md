@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > # Solución al diseño e implementación de la red corporativa LAN-WAN con IPv4 e IPv6 en Cisco Packet Tracer.
 
-Los archivos exportados de show running-config estan en [<> Code](https://github.com/MarshallGomez1103/ProyectoFinal)
+Los archivos exportados de show running-config estan en [<> Code](https://github.com/MarshallGomez1103/ProyectoFinal) y tambien las actas de reunion.
 
 ## Índice
 
